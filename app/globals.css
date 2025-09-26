@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, Segoe UI, Inter, Roboto, Arial, sans-serif; color: #e7ecff;
+  background: radial-gradient(1200px 600px at 10% -10%, #9be5ff40, transparent),
+             radial-gradient(1200px 600px at 110% 10%, #ffd0e640, transparent),
+             linear-gradient(180deg, #0b1221, #0f1530); min-height: 100vh; }
+.app-shell { min-height: 100vh; display: grid; grid-template-rows: auto 1fr auto; }
+.container { max-width: 1200px; margin: 0 auto; padding: 24px; width: 100%; }
+.nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(10px); background: rgba(10,15,35,.45); border-bottom: 1px solid rgba(120,130,160,.25); }
+.nav .brand { display:flex; align-items:center; gap:10px; font-weight:900; font-size:22px; padding:14px 24px; }
+.logo { filter: drop-shadow(0 3px 10px rgba(0,0,0,.3)); }
+.footer { padding: 18px 24px; text-align:center; opacity:.8; border-top:1px solid rgba(120,130,160,.25); background: rgba(10,15,35,.35); }
+.card { background: rgba(17, 25, 40, 0.75); border: 1px solid rgba(120,130,160,.25); border-radius: 16px; padding: 16px; box-shadow: 0 18px 40px rgba(16,22,47,.25); }
+.card:hover { transform: translateY(-1px); transition: .2s ease; }
+.h1 { font-size: 32px; font-weight: 900; margin: 0 0 10px; }
+.h3 { font-size: 18px; font-weight: 800; margin: 0 0 8px; }
+.row { display:flex; gap: 12px; align-items:center; flex-wrap:wrap; }
+.grid2 { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:12px; }
+.label { font-size: 12px; opacity: .9; margin-bottom: 4px; }
+.input, select { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #374151; background:#0f1326; color:#e7ecff; }
+.input:focus, select:focus { outline: none; border-color: #60a5fa; }
+.button { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 14px; border-radius:12px; border:1px solid #2a3352; background:#10172a; color:#e7ecff; cursor:pointer; text-decoration:none; }
+.button:hover { filter: brightness(1.08); }
+.button.primary { background: linear-gradient(135deg, #60a5fa, #3b82f6); color: #06152a; border-color: #356fd6; }
+.badge { font-size: 12px; padding: 2px 6px; border-radius: 6px; border: 1px solid transparent; }
+.badge.green { background:#e7fff2; color:#0a7a42; border-color:#b8f3d2; }
+.badge.blue  { background:#e7f1ff; color:#0a3a7a; border-color:#c6ddff; }
+.rankBubble { background: linear-gradient(135deg, #6ee7ff, #a78bfa); color: #0a0f1e; font-weight: 800; font-size: 12px; padding: 4px 8px; border-radius: 999px; }
+.priceBig { font-weight: 900; font-size: 22px; }
+.airport-dropdown { position:absolute; z-index:1000; top:100%; left:0; right:0; background:#fff; color:#111827; border:1px solid #e5e7eb; border-top:none; border-radius:0 0 10px 10px; box-shadow:0 12px 30px rgba(0,0,0,.12); max-height:280px; overflow-y:auto; }
+.airport-item { padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; gap:8px; }
+.airport-item:hover { background:#f3f4f6; }
+.ctaRow { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; }
+.breakdown { font-size: 14px; margin-top: 6px; line-height: 1.6; }
+.totalLine { margin-top: 6px; font-weight: 800; }
+.mt16 { margin-top:16px; }
